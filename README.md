@@ -9,7 +9,7 @@ Setup
 Clone the repository
 
 git clone <your-repo-url>
-cd ox-test-backend
+cd OX-Test-Backend
 
 
 Install dependencies
